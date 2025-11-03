@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Busy Day Schedule</title>
+  <style>
+    /* Style for the entire page */
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f9;
+      text-align: center;
+      margin: 40px;
+    }
+
+    h1 {
+      color: #333;
+    }
+
+    /* Style for the entire table */
+    table {
+      width: 70%;
+      margin: 0 auto;
+      border-collapse: collapse;
+      background-color: #ffffff;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    }
+
+    /* Style for all table cells */
+    td, th {
+      border: 2px solid #666;
+      padding: 12px;
+      text-align: left;
+    }
+
+    /* Style for the header row */
+    th {
+      background-color: #4a90e2;
+      color: white;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    /* Style applied to a specific table row (the lunch row) */
+    tr.lunch {
+      background-color: #eaf6ff;
+      font-weight: bold;
+    }
+
+    /* Style for a specific column using nth-child selector (time column) */
+    td:nth-child(1) {
+      background-color: #f0f0f0;
+      font-weight: bold;
+      width: 30%;
+    }
+
+    /* Hover effect on all rows */
+    tr:hover {
+      background-color: #dbeeff;
+      transition: 0.3s;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>My Busy Day Schedule</h1>
+
+  <table>
+    <tr>
+      <th>Time</th>
+      <th>Activity</th>
+    </tr>
+    <tr>
+      <td>7:00 AM</td>
+      <td>Wake up and get ready for the day</td>
+    </tr>
+    <tr>
+      <td>8:00 AM</td>
+      <td>Eat breakfast and check emails</td>
+    </tr>
+    <tr>
+      <td>9:00 AM</td>
+      <td>Attend morning work meeting</td>
+    </tr>
+    <tr>
+      <td>11:00 AM</td>
+      <td>Complete project tasks and reports</td>
+    </tr>
+    <tr class="lunch">
+      <td>12:30 PM</td>
+      <td>Lunch break with coworkers</td>
+    </tr>
+    <tr>
+      <td>2:00 PM</td>
+      <td>Run errands and grocery shopping</td>
+    </tr>
+    <tr>
+      <td>4:00 PM</td>
+      <td>Go to the gym for a workout</td>
+    </tr>
+    <tr>
+      <td>6:30 PM</td>
+      <td>Cook and eat dinner</td>
+    </tr>
+    <tr>
+      <td>8:00 PM</td>
+      <td>Relax and watch a show</td>
+    </tr>
+    <tr>
+      <td>10:00 PM</td>
+      <td>Get ready for bed and read</td>
+    </tr>
+  </table>
+
+</body>
+</html>
